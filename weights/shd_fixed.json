@@ -1,0 +1,21 @@
+{
+  "task": "shd",
+  "arm": "fixed",
+  "kwargs": {
+    "input_size": 700,
+    "hidden_size": 128,
+    "output_size": 20,
+    "adaptive_omega_a": 5.0,
+    "adaptive_omega_b": 10.0,
+    "adaptive_b_offset_a": 2.0,
+    "adaptive_b_offset_b": 3.0,
+    "out_adaptive_tau_mem_mean": 20.0,
+    "out_adaptive_tau_mem_std": 5.0,
+    "dt": 0.01
+  },
+  "fixed_gain": 0.9072183074355126,
+  "physical_bin_seconds": 0.004,
+  "validation_permutation_seed": 412,
+  "validation_start": 7341,
+  "evaluation": "fresh TorchScript instance under no_grad"
+}

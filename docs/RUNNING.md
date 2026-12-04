@@ -50,7 +50,7 @@ CTM ticks are internal computation steps. A sequence task needs an explicit deci
 
 Work in a fresh copy when using `neuro_train.py`, `neuro_followup.py`, or `neuro_shd.py`, since these scripts write local results. SHD also requires the `brf_official` directory beside `code` and official SHD archives in `data`. The fixed-gain SHD run depends on a preceding dynamic-gain run.
 
-Diagnostic and conversion scripts expect local checkpoints/configurations produced by training. They cannot operate solely on this source-only checkout. No historical configuration, output or trained model is distributed here.
+The published safetensors checkpoints and minimal evaluation configurations are supported by `scripts/evaluate.py`; see EVALUATION.md. Older diagnostic/conversion scripts expect the original training checkpoint format, including metadata, and cannot directly consume these tensor-only files. Experiment outputs and optimizer states remain excluded.
 
 ## Validation scope
 

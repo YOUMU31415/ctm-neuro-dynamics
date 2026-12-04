@@ -18,3 +18,4 @@ experiments/*/data/
 *.parquet
 *.png
 *.zip
+!weights/*.json

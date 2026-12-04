@@ -1,0 +1,140 @@
+{
+  "format": "safetensors",
+  "models": {
+    "parity64_mlp": {
+      "weights": "parity64_mlp.safetensors",
+      "config": "parity64_mlp.json",
+      "bytes": 3736480,
+      "sha256": "6341b4056a1154301b5467c2ff160539be0f59acbc31c3605b7c1000f69d9739",
+      "config_sha256": "37151fd2fa754134877835206dcb878ef733d6731330a1f3c78ef181e5a07fb1",
+      "source_checkpoint_sha256": "c7ac3e2ac9141726d070935d0d89587ce3eee0414aa17619535c2a75af34e524",
+      "selection": "best validation checkpoint"
+    },
+    "parity64_oscillator": {
+      "weights": "parity64_oscillator.safetensors",
+      "config": "parity64_oscillator.json",
+      "bytes": 3518952,
+      "sha256": "ac258649dad3b4fd4810cdb20f6f7d6c4e11939dc6d2e35d4ee5d4c0daf66182",
+      "config_sha256": "db49762941cdd3ded06b307a75159be2e826d3a3071c3a0ac0fd7b4726a126c9",
+      "source_checkpoint_sha256": "c079920733d76dfb694145aac39ca2ca803cdfc75de478b605f95b10cca955df",
+      "selection": "best validation checkpoint"
+    },
+    "parity64_brf": {
+      "weights": "parity64_brf.safetensors",
+      "config": "parity64_brf.json",
+      "bytes": 3518952,
+      "sha256": "d39c8f2195f2208a857235c140f8a4532ccab6e704f5916c49a3cd7fb90afe84",
+      "config_sha256": "e60a993cf4fff824de234a3572a8d21bd12ad9fc42ab16b1f53554f9afcddc37",
+      "source_checkpoint_sha256": "e79a880fd22a9e9d082586ced8b616ecd255ddc0787bf0c19fdcd0692d79dbbe",
+      "selection": "best validation checkpoint"
+    },
+    "parity64_gain": {
+      "weights": "parity64_gain.safetensors",
+      "config": "parity64_gain.json",
+      "bytes": 3518952,
+      "sha256": "7a36fc369e4b9ca79fdd6203ce1be05d6d2341c609e9db020ffda859e981cf14",
+      "config_sha256": "52497bc3c3025d06876d7f1f01cba03792dc30e8dccfdfa4d992360234a16a82",
+      "source_checkpoint_sha256": "ca9f369fe5c2cb8dd8f8dae6327da17e66ad35975591b356d46acfb864004561",
+      "selection": "best validation checkpoint"
+    },
+    "shd_rf": {
+      "weights": "shd_rf.safetensors",
+      "config": "shd_rf.json",
+      "bytes": 435680,
+      "sha256": "48dceb53ce66a029dad5263c648da4326e7086e9df297a448722f63f3a58f042",
+      "config_sha256": "a096ac481235df2bd19bf8f9079b2f10a4a1494a78dfdf917afc349b4371ea40",
+      "source_checkpoint_sha256": "07d078bc4b1b6abfcae4a5f8ac667100871c8007f72ef60095c292a9fd593e2e",
+      "selection": "best validation checkpoint"
+    },
+    "shd_brf": {
+      "weights": "shd_brf.safetensors",
+      "config": "shd_brf.json",
+      "bytes": 435680,
+      "sha256": "6353b9d71a7ef5a013b4ac0982c2999330a43fb75952eed1c2b730d336549f45",
+      "config_sha256": "1b188377a1b0e338cefe11e551f6a00051eb3f51cd4a3b7fd5c632f7527f53fd",
+      "source_checkpoint_sha256": "2dd96f40e860ddd692b79c2d99d4ef6d629b760ea4d22f9c2bcb425386cfa384",
+      "selection": "best validation checkpoint"
+    },
+    "shd_gain": {
+      "weights": "shd_gain.safetensors",
+      "config": "shd_gain.json",
+      "bytes": 435680,
+      "sha256": "5af9f2977c5cc5e82d7ae60a663877feb5dc123b900b56068d1202af0c1f464a",
+      "config_sha256": "40873da6efe49558c0a0fb28972c9baf49478dafa7f6b69e4cdaf13467c0cf69",
+      "source_checkpoint_sha256": "80abfd46fc1c371d5231df822db6b7be24d8b82aa118159d79b4449fc9214cde",
+      "selection": "best validation checkpoint"
+    },
+    "shd_fixed": {
+      "weights": "shd_fixed.safetensors",
+      "config": "shd_fixed.json",
+      "bytes": 435680,
+      "sha256": "9e5ca9037a538e885df33b97f0c08f504abeec73c25beec6b5d7092b4764ffb3",
+      "config_sha256": "f2d6d49dfedb37e37b879c98c69d7757324b0005b2ef3aea732e6dbd421d3ee6",
+      "source_checkpoint_sha256": "7d06b7d235c6c85e7bfe478b3766ba7fa0f8559d1e4815182d1279bec638823a",
+      "selection": "best validation checkpoint"
+    },
+    "parity64_brf_detached": {
+      "weights": "parity64_brf_detached.safetensors",
+      "config": "parity64_brf_detached.json",
+      "bytes": 3518952,
+      "sha256": "4ec2f8c989052b8fccfbfbbc1f915359630efe307484b2b5dc06c9ea19e226f9",
+      "config_sha256": "6d3831fed889289603099480b154916f10bc155e7e0f98530661418fe0b6df29",
+      "source_checkpoint_sha256": "ffeac5c9986131b01d1150c0a3afabebb4351c0738f8c1f7d84982569edd06b9",
+      "selection": "best validation checkpoint"
+    },
+    "parity64_brf_adaptive": {
+      "weights": "parity64_brf_adaptive.safetensors",
+      "config": "parity64_brf_adaptive.json",
+      "bytes": 3523240,
+      "sha256": "ae7d10c7e7b3dd6c319541aeb232b094b12d4667ad6cbfa920fa6159c2a6986b",
+      "config_sha256": "fa40f78e71effaefcb0332bdc56834a477beb868a13328442285dc19f4c6c2e1",
+      "source_checkpoint_sha256": "508622a5349ec7611ab55b467e0fbf364ee4fa25a0aa2ff132d3f6cb3b75090a",
+      "selection": "best validation checkpoint"
+    },
+    "parity16_mlp": {
+      "weights": "parity16_mlp.safetensors",
+      "config": "parity16_mlp.json",
+      "bytes": 3533344,
+      "sha256": "64eab32713e067d4c10fb1daf9fd44657ff1ba848ad427fa6c7fc0c6c2b21997",
+      "config_sha256": "34f45244bbd70b4f1d081f6868e826c15ee3716e66a8a39ecea647f2c1fca57c",
+      "source_checkpoint_sha256": "6e6abc0b743b9224a8969fb339d06937e9eb6d44e4af7f3ce5b14385bb9b94d9",
+      "selection": "best validation checkpoint"
+    },
+    "parity16_oscillator": {
+      "weights": "parity16_oscillator.safetensors",
+      "config": "parity16_oscillator.json",
+      "bytes": 3315816,
+      "sha256": "a38d929321e12534cdb349ac815dfc88a2303f720ab0982501af543e036f9f4a",
+      "config_sha256": "6fe442f58282c71eb003320100f098d17c343e4df8f83f0d5abdef9ebe3acd0f",
+      "source_checkpoint_sha256": "ec6f8f6cde375a6a7638c23eb047c31992d690221f76c29b20f3ef813d820a54",
+      "selection": "best validation checkpoint"
+    },
+    "parity16_brf": {
+      "weights": "parity16_brf.safetensors",
+      "config": "parity16_brf.json",
+      "bytes": 3315816,
+      "sha256": "49f6e6074adc8312f5621148c547255145fadb5457125734546104940efddbb0",
+      "config_sha256": "fb24ce7912a4d4a761461cd6aa32b5ff02ad7e03a2cc8dfd22da2c4e7a892e4c",
+      "source_checkpoint_sha256": "592589df5f9eb63a52d54b246708666244f314f875dd746719feadeffbc22b11",
+      "selection": "best validation checkpoint"
+    },
+    "parity16_brf_detached": {
+      "weights": "parity16_brf_detached.safetensors",
+      "config": "parity16_brf_detached.json",
+      "bytes": 3315816,
+      "sha256": "96136c0ddd64f150238abed9677be3ad80f4284090ba055700d8b78a4bbb23c3",
+      "config_sha256": "86043c813c81ba43f25dd5946485e52be5f4fdb6dad7c63c4d9b308ce0449a3f",
+      "source_checkpoint_sha256": "71fb01fd590c953ecfe70f57e3f72243db6d709740cdc529ca93cd991b76f84e",
+      "selection": "best validation checkpoint"
+    },
+    "parity16_brf_adaptive": {
+      "weights": "parity16_brf_adaptive.safetensors",
+      "config": "parity16_brf_adaptive.json",
+      "bytes": 3320096,
+      "sha256": "79a3f359c2adaf030889a78ecaa292072154df0bf7cc1e0639eb171d7332812d",
+      "config_sha256": "54edcf1fcf0c7dd6f400108fbc2a24dc6fa9b7ba5f2511b091b69ae41250f489",
+      "source_checkpoint_sha256": "d99d61b683a825a622c29fe75b199dccd64e0e0d06bf29089a91c7e442ddca95",
+      "selection": "best validation checkpoint"
+    }
+  }
+}
