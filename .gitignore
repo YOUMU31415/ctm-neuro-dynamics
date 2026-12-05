@@ -19,3 +19,8 @@ experiments/*/data/
 *.png
 *.zip
 !weights/*.json
+# three evaluation-only studies ship their own tables/figures
+!experiments/neuro_20261205_three_benchmarks/results/
+!experiments/neuro_20261205_three_benchmarks/results/*.json
+!experiments/neuro_20261205_three_benchmarks/results/*.csv
+!experiments/neuro_20261205_three_benchmarks/results/*.png
